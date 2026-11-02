@@ -59,7 +59,7 @@ const Kalapaikka: React.FC = () => {
 
             <h3 style={{ textAlign: 'center' }}>Info</h3>
             <p>
-              <strong>Luvat ja kalastusäännöt</strong>:{' '}
+              <strong>Luvat ja kalastussäännöt</strong>:{' '}
               <span className='links'
                 onClick={() => openLink('https://www.lopenkalatalousalue.fi/')}
               >

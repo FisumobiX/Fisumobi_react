@@ -60,9 +60,41 @@ export const kalapaikat: Location[] = [
     paikka: 'Paistunturin erämaa-alue',
     lat: 69.653179, 
     lng: 26.361482,
-    lajit: 'rautu ja taimen ',
+    lajit: 'rautu ja taimen',
     url:'../paistunturi'
   },
+
+  //Pohjanmaa
+  {
+    paikka: 'Syvälampi - Syvis',
+    lat: 63.59992264441748,   
+    lng: 23.674473811648138,
+    lajit: 'kirjolohi, siika, ahven ja suutari',
+    url:'../syvalampi'
+  },
+  {
+    paikka: 'Markunkoski',
+    lat: 63.519867679935494,    
+    lng: 23.731072052056287,
+    lajit: 'kirjolohi',
+    url:'../syvalampi'
+  },
+  {
+    paikka: 'Mosalankoski',
+    lat: 63.54371991993007,     
+    lng: 23.70464657893284,
+    lajit: 'kirjolohi',
+    url:'../syvalampi'
+  },
+  {
+    paikka: 'Ojalankoski',
+    lat:  63.60830731976858,      
+    lng: 23.530766539943155,
+    lajit: 'kirjolohi',
+    url:'../syvalampi'
+  },
+
+ 
 
     //Keski-Suomi Pihtipudas, 
     {
@@ -630,6 +662,39 @@ export const kalapaikat: Location[] = [
   },
 ];
 
+export const koskikalastuspaikat: Location[] = [
+    //Viitasaari
+    {
+      paikka: 'Kolima–Keitele-koskireitti',
+      lat: 63.16806273274734, 
+      lng: 25.93646050196188 ,
+      lajit: 'taimen, harjus, ahven ja hauki',
+      url:'../pohjois-keitele'
+    },
+    {
+      paikka: 'Keihärinkoski',
+      lat: 63.11169590565237, 
+      lng: 25.561016835685628,
+      lajit: 'taimenen, harjus, ahven, hauki ja kuha',
+      url:'../pohjois-keitele'
+    },
+    {
+      paikka: 'Huopanankoski',
+      lat: 63.049266133646974, 
+      lng: 25.529770613697497,
+      lajit: ' taimen, harjus, säynävä ja siika',
+      url:'../pohjois-keitele'
+    },
+];
 
+export const esteettomat: Location[] = [
+  {
+    paikka: 'Syvälampi - Syvis',
+    lat: 63.59995126698802,  
+    lng: 23.67438798096087,
+    lajit: 'kirjolohi, siika, ahven ja suutari',
+    url:'../syvalampi'
+  },
+];
 //Esteettömät 
 //Muonio, Pieni Harjujärvi

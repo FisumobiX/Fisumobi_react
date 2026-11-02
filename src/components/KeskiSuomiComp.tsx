@@ -17,7 +17,7 @@ const KeskiSuomiComp: React.FC = () => {
           <IonLabel>Saarijärven alue</IonLabel>
         </IonItem>
         <IonItem button routerLink="/pohjois-keitele" detail lines="none">
-          <IonLabel>Pohjois-Keitele</IonLabel>
+          <IonLabel>Ylä- ja Keski-Keitele</IonLabel>
         </IonItem>
         <IonItem detail lines="none">
           <IonLabel>Pac-Man</IonLabel>

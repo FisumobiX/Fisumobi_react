@@ -23,11 +23,15 @@ import Paistunturi from './kalapaikat/Lappi/Paistunturi';
 import Kainuu from './pages/Kainuu';
 import KitkajoenYlaosa from './kalapaikat/Kainuu/KitkajoenYlaosa';
 
+import Pohjanmaa from './pages/Pohjanmaa';
+import Syvalampi from './kalapaikat/Pohjanmaa/Syvalampi';
+
 import KeskiSuomi from './pages/Keski-Suomi';
 import Pihtipudas from './kalapaikat/Keski-Suomi/Pihtipudas';
 import Kivijarvi from './kalapaikat/Keski-Suomi/Kivijarvi';
 import Saarijarvi from './kalapaikat/Keski-Suomi/Saarijarvi';
 import PohjoisKeitele from './kalapaikat/Keski-Suomi/Pohjois-Keitele';
+
 
 
 import Satakunta from './pages/Satakunta';
@@ -178,6 +182,9 @@ const RouteGuard: React.FC = () => {
 
             <Route path="/place/Kainuu" exact component={Kainuu} />
             <Route path="/KitkajoenYlaosa" exact component={KitkajoenYlaosa} /> 
+
+            <Route path="/place/Pohjanmaa" exact component={Pohjanmaa} />
+            <Route path="/Syvalampi" exact component={Syvalampi} /> 
 
             <Route path="/place/Keski-Suomi" exact component={KeskiSuomi} />
             <Route path="/Pihtipudas" exact component={Pihtipudas} />

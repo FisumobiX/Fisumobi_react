@@ -25,30 +25,38 @@ const Kalapaikka: React.FC = () => {
   );
   
     return (
-      <MainLayout title="Fisumobi" pagetitle={<span style={{ fontSize: '0.9rem', color: '#007aff', letterSpacing: '2px', fontStyle: 'italic' }}> - Pohjois-Keitele</span>} footer={footer}>
+      <MainLayout title="Fisumobi" pagetitle={<span style={{ fontSize: '0.9rem', color: '#007aff', letterSpacing: '2px', fontStyle: 'italic' }}> - Ylä- ja Keski-Keitele</span>} footer={footer}>
        <article className="articleText"> 
         <div className="textIntroduction">
             <p>
-            Keitele on Kymijoen vesistön suurin ja Keski-Suomen toiseksi suurin järvi. 
-            Alueen lupien piiriin kuuluu myös Muuruejärvi, jonka vedet laskevat Keihärinkosken kautta Ylä-Keiteleeseen
+            Keitele on Kymijoen vesistön suurin ja Keski-Suomen toiseksi suurin järvi, jonka vedet ympäröivät Viitasaaren kaupunkia. Kalastuspaine Keiteleellä on vähäistä ja kalakannat ovat erinomaiset. Alueen yhtenäislupa kattaa myös Muuruejärven, jonka vedet laskevat Keihärinkosken kautta Ylä-Keiteleeseen.
             </p>
             <p>
-              Alueen koskikalastuskohteet ovat Huopanankoski, Kolima–Keitele-koskireitillä Kymönkoski, Kärnänkoski ja Kellankoski vain perhokalastukseen.
+            Alueen tunnettuja koskikalastuskohteita ovat taimenistaan kuuluisat Huopanankoski ja Keihärinkoski. Kolima–Keitele-koskireitillä on mahdollisuus kalastaa kolmella koskella.
             </p>
         </div>
           <h4>Ylä- ja Keski-Keitele</h4>
           <p>
-          Ylä-Keiteleen ja Keski-Keiteleen vedet luokitellaan vedenlaadultaan erinomaisiksi ja hyviksi. Ylä-Keiteleen suurinselkä on syvä ja vähäsaarinen Pihkurinselkä, jossa Keiteleen taimen parhaiten viihtyy. Keski-Keiteeleen isoja selkiä ovat Kokon-, Suova- ja Karttuselät, joissa syvänteistä nousee jyrkästi matalikkoja ja karikoita.
+          Ylä- ja Keski-Keiteleen vedenlaatu on luokiteltu erinomaiseksi tai hyväksi.
           </p>
           <p>
-          Ylä- ja Keski-Keiteleen saaliskaloja ovat hauki, kuha, suureksikin kasvavat ahvenet ja suurten selkien taimenet ja järvilohi.
+          Keitelepohjan matalat, ruovikkoiset lahtivedet ovat erinomaisia haukivesiä, niin rannalta kuin veneestäkin kalastaa. 
+          </p>
+          <p>
+          Ylä-Keiteleen suurin selkä on syvä ja vähäsaarinen Pihkurinselkä, jossa Keiteleen taimen parhaiten viihtyy. Täällä on vetouistelijoiden apajat.
+          </p>
+          <p>
+          Keski-Keiteleen isoja selkiä ovat Kokon-, Suova- ja Karttuselät, joissa syvänteistä nousee jyrkästi matalikkoja ja karikoita. Suovanselällä pilkkijät ovat talvella tavallinen näky.
+          </p>
+          <p>
+          Ylä- ja Keski-Keiteleen pääasiallisia saaliskaloja ovat hauki, kuha, suureksikin kasvavat ahvenet sekä suurten selkien taimenet ja järvilohi. Talvella pilkkiin ottaa myös made. Lisäksi lahna ja säyne ovat paikoitellen yleisiä saaliita rannalta kalastavillekin.
           </p>
         <h4>Muuruejärvi</h4>
         <p>
-          Muuruejärvi on luontaisestilisääntyvän Huopanankosken taimenen syönnösalueita.
+        Muuruejärven kalasto on samankaltainen kuin Keiteleen. Kuhakanta on hyvä, ja Muuruejärvi on luontaisesti lisääntyvän Huopanankosken ja Keihärinkosken taimenen syönnösaluetta.
         </p>
         <p>
-            <Link to={`/map/Kalakartta?lat=${63.14121328850435}&lng=${25.17624067991607}&zoom=11`}>  
+            <Link to={`/map/Kalakartta?lat=${63.11766365349322}&lng=${25.674117828698943}&zoom=11`}>  
             <FaMap color='#4cd964'/>&nbsp;  Näytä kartalla
             </Link>
         </p>
@@ -58,9 +66,9 @@ const Kalapaikka: React.FC = () => {
         <p>
           <strong>Luvat ja kalastusäännöt ym.</strong>:{' '}
             <span className='links'
-                onClick={() => openLink('https://kivijarvenkta.fi/kalastusluvat/')}
+                onClick={() => openLink('https://keiteleenkta.fi/kalastusluvat/')}
               >
-                Kivijärven kalastalousalue
+                Keiteleen kalatalousalue
             </span>
         </p>
         <p>
@@ -75,13 +83,21 @@ const Kalapaikka: React.FC = () => {
         <h4>Jokikalastuskohteet</h4>
         </p>
         <strong>Kolima–Keitele-koskireitti</strong>
-        <br/>
         <p>
-         Koskilla saa kalastaa 6576  eräluvalla. Koskilla on kalastajakiintiöt. Kastuskohteena lajit ahven, harjus, hauki, siika, taimen.
+        Kärnän- ja Kymönjärven välisellä noin 8,5 km pitkällä koskireitillä ovat Kymönkoski, Kärnänkoski sekä keskimmäinen koskista vain perhokalastukseen tarkoitettu Kellankoski.
+        </p>
+        <p>
+         Koskilla saa kalastaa Metsähallituksen Eräluvat-palvelun luvalla 6576 Kolima–Keitele-koskireitti. Koskilla on kalastajakiintiöt. Kastuskohteena lajit taimen, harjus, ahven ja hauki.
+         </p>
+         <p>
+          Koskilla on vuokrakämppä, laavuja nuotiopaikkoja yms.
          </p>
          <strong>Keihärinkoski</strong>
          <p>
-          Taimenistaan tunnettu Keihärinkoski Muuruejärven ja Ylä-Keiteleen välissä, jossa kalastus tapahtuu Metsähallituksen Erälupapalvelun 6586 Keihärinkoski -luvalla.
+          Yli 200 metriä pitkä koski Muuruejärven ja Ylä-Keiteleen välissä, jossa kalastus tapahtuu Metsähallituksen Eräluvat-palvelun 6586 Keihärinkoski -luvalla. Kalastus on sallittu ainoastaan perhokalastusvälinein. Saaliina taimenen lisäksi harjus, ahven, hauki ja kuha.
+         </p>
+         <p>
+         Koskella on vuokrakämppiä ja keittokatos.
          </p>
          <strong>Huopanankoski</strong> 
          <p>
@@ -123,27 +139,7 @@ nimikkokivensä rannalle.
                 Koirasalmi
             </span>
         </p>
-        <p>
-        <hr/>
-        <br/>
-
-          <strong>Palvelut</strong>: Maksuton matkaparkki Kivijärvellä 1.5 – 31.10. Matkailuauto/vaunu ja telttapaikat. Tilaa noin 15 autolle ja vaunulle. Vesipiste, ajokaivo ja ilmainen sähkö.
-                    Paikalla on sähköautoille 11kW laturi.<br/>
-                    Peltokankaantie 75, 43800 Kivijärvi
-        </p>
-
-
-        <p>
-              Metsähallituksen kalavedet:
-        </p>
-            Koskikalastukseen Kolima-Keitele-Koskireitti (erälupa 6576) - lupa, jossa kalastupaikkoina Kärnän-, Kellan,- ja Kymönkoski.
-          <p>
-           Perhokalastukseen Keihärinkoski (erälupa 6586).
-          </p>
-          <p>
-          Kaunislampi (erälupa 6567) johon istutetaan kirjolohta.
-          </p>
-     
+   
 
          <div className="kalapaikkaKuva">
             <img
