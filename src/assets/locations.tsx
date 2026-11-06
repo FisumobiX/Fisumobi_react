@@ -183,7 +183,43 @@ export const kalapaikat: Location[] = [
       lajit: 'kuha, ahven, hauki,taimen ja järvilohi',
       url:'../pohjois-keitele'
     },
+    {
+      paikka: 'Kolima–Keitele-koskireitti',
+      lat: 63.16806273274734, 
+      lng: 25.93646050196188 ,
+      lajit: 'taimen, harjus, ahven ja hauki',
+      url:'../pohjois-keitele'
+    },
+    {
+      paikka: 'Keihärinkoski',
+      lat: 63.11169590565237, 
+      lng: 25.561016835685628,
+      lajit: 'taimenen, harjus, ahven, hauki ja kuha',
+      url:'../pohjois-keitele'
+    },
+    {
+      paikka: 'Huopanankoski',
+      lat: 63.049266133646974, 
+      lng: 25.529770613697497,
+      lajit: ' taimen, harjus, säynävä ja siika',
+      url:'../pohjois-keitele'
+    },
     
+    //saarijarvi
+    {
+      paikka: 'Pajulampi',
+      lat: 62.693218584570324,  
+      lng: 25.297806531847066,
+      lajit: 'kirjolohi, ahven, hauki',
+      url:'../saarijarvi'
+    },
+    {
+      paikka: 'Konttijoki-Kotajoki',
+      lat: 62.63693142017252,   
+      lng: 25.047436189581557,
+      lajit: 'taimen, ahven, hauki',
+      url:'../saarijarvi'
+    },
    
   //Pirkanmaa
   {
@@ -693,6 +729,13 @@ export const esteettomat: Location[] = [
     lat: 63.59995126698802,  
     lng: 23.67438798096087,
     lajit: 'kirjolohi, siika, ahven ja suutari',
+    url:'../syvalampi'
+  },
+  {
+    paikka: 'Pajulampi',
+    lat: 62.693218584570324,  
+    lng: 25.297806531847066,
+    lajit: 'kirjolohi, ahven, hauki',
     url:'../syvalampi'
   },
 ];

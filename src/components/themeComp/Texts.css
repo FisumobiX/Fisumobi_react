@@ -1,11 +1,11 @@
 .kalastupaikkaLista {
-   position: relative;
-   top: -5px;
+   /* position: relative; */
+   /* top: -5px; */
    background: var(--bg-background);
  }
 
 .kalastupaikkaLista ion-item {
-   border: 1px solid var(--border-color);
+   /* border: 1px solid var(--border-color); */
    --background: var(--bg-component-header);
    color: var(--text-color);
  }

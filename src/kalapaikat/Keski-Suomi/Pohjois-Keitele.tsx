@@ -79,6 +79,13 @@ const Kalapaikka: React.FC = () => {
                 Keski-Suomen kalapaikkaopas
             </span>
         </p>
+        <div className="kalapaikkaKuva">
+            <img
+              src="./images/kalapaikkakuvat/kesa/uistelu5.png"
+              className="imgKalastuspaikka"
+              alt="hauki"
+            />
+          </div>
         <p>
         <h4>Jokikalastuskohteet</h4>
         </p>
@@ -99,15 +106,47 @@ const Kalapaikka: React.FC = () => {
          <p>
          Koskella on vuokrakämppiä ja keittokatos.
          </p>
+         <p>
+         <div className="kalapaikkaKuva">
+            <img
+              src="./images/kalapaikkakuvat/kesa/perhokalastaja.png"
+              className="imgKalastuspaikka"
+              alt="hauki"
+            />
+          </div> 
+        </p>
          <strong>Huopanankoski</strong> 
          <p>
-         Suomen merkittävimpiä ja tunnetuimpia koskikalastusalueita. Huopanan
-merkitystä nostaa alueen historia, sillä Huopanankoskella perhokalastusta on
-aloitettu harjoittaa jo 1800 -luvun lopulla. Huopanankoski on suomalaisen
-urheilukalastuksen historiasta tunnetuimpia sisävesikohteita. Kirjailija Juhani
-Aho lienee tunnetuimpia koskella kalastaneista ja sai jopa oman
-nimikkokivensä rannalle.
-        </p>    
+         Yksi Suomen tunnetuimmista urheilukalastuskoskista, joka on erityisen kuuluisa taimenista.
+         </p>
+         <p>
+         Taimenen lisäksi koskesta voi saada saaliiksi säynävää, harjusta ja siikaa. Istutettavia kalalajeja ovat taimen ja harjus. Koski on noin kilometrin pituinen, ja siellä kalastetaan C&R-periaatteella (Catch and Release), eli kaikki saaliiksi saadut kalat on vapautettava.
+         </p>
+         <p>
+         Huopanankosken merkittävyyttä lisää sen pitkä historia. Perhokalastusta on harjoitettu koskella jo 1800-luvun lopulta lähtien, ja se on yksi suomalaisen vapaa-ajankalastuksen historian tunnetuimmista sisävesikohteista. Kirjailija Juhani Aho on yksi koskella kalastaneista tunnetuimmista henkilöistä. Hän sai jopa oman nimikkokivensä kosken rannalle.
+        </p> 
+        <p>
+          <strong>Tietoa, historiaa ym.</strong>:{' '}
+            <span className='links'
+                onClick={() => openLink('https://fi.wikipedia.org/wiki/Huopanankoski')}
+              >
+                Wikipedia/Huopanankoski
+            </span>
+        </p>
+        <p>
+          <strong>Luvat ja kalastusäännöt ym.</strong>:{' '}
+            <span className='links'
+                onClick={() => openLink('https://www.huopanankoski.com/kalastus-koskessa/')}
+              >
+                Huopanankoski
+            </span>
+        </p>
+        <strong>Hilmonkoski</strong>  
+        <p>
+         Noin 3 kilometriä pitkä koskijakso Kannonkoskella, joka on tunnettu kalastuskohde taimenen ja harjuksen kalastukseen.
+        </p>
+        <p>
+        Paikalla kalastuskeskuksen ”lupakioski”, tulipaikka ja käymälä sekä puu- ja jätehuolto.</p>  
         <p>
           <strong>Luvat ja kalastusäännöt ym.</strong>:{' '}
             <span className='links'
@@ -138,16 +177,7 @@ nimikkokivensä rannalle.
               >
                 Koirasalmi
             </span>
-        </p>
-   
-
-         <div className="kalapaikkaKuva">
-            <img
-              src="./images/kalapaikkakuvat/kesa/uistelu5.png"
-              className="imgKalastuspaikka"
-              alt="hauki"
-            />
-          </div> 
+        </p> 
         </article>
       </MainLayout>
     );

@@ -413,8 +413,7 @@ export default function KarttaComp() {
             fontWeight: 'bold'
           }}
         >
-          <FaMapPin style={{ marginRight: '7px' }} />
-          Karttatasot {layerMenuOpen ? '▲' : '▼'}
+          {layerMenuOpen ? '▲' : '▼'}
         </button>
 
 
@@ -481,7 +480,7 @@ export default function KarttaComp() {
 
               <FaMapPin color="#FF4433" size={16} />
 
-              Esteettömät
+              Esteetön kalapaikka
             </label>
 
 
@@ -548,9 +547,9 @@ export default function KarttaComp() {
           cursor: 'pointer',
           boxShadow: '0 2px 4px rgba(0,0,0,0.2)'
         }}
-        title="Paikanna minut"
+        title="Paikanna laite"
       >
-        <FaCrosshairs size={20} />
+        <FaCrosshairs size={18} />
       </button>
 
 
