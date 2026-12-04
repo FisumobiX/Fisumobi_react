@@ -32,8 +32,6 @@ import Kivijarvi from './kalapaikat/Keski-Suomi/Kivijarvi';
 import Saarijarvi from './kalapaikat/Keski-Suomi/Saarijarvi';
 import PohjoisKeitele from './kalapaikat/Keski-Suomi/Pohjois-Keitele';
 
-
-
 import Satakunta from './pages/Satakunta';
 import Siuronkoski from './kalapaikat/Satakunta/Siuronkoski';
 
@@ -43,6 +41,7 @@ import Kaartjarvi from './kalapaikat/Hame/Kaartjarvi';
 import Paajarvi from './kalapaikat/Hame/Paajarvi';
 
 import Uusimaa from './pages/Uusimaa';
+import Ridas from './kalapaikat/Uusimaa/Ridas';
 import Hiidenvesi from './kalapaikat/Uusimaa/Hiidenvesi';
 import Karkkilankosket from './kalapaikat/Uusimaa/Karkkilankosket';
 import LantinenSuomenlahti from './kalapaikat/Uusimaa/LantinenSuomenlahti';
@@ -201,6 +200,7 @@ const RouteGuard: React.FC = () => {
             <Route path="/Paajarvi" exact component={Paajarvi} />   
 
             <Route path="/place/Uusimaa" exact component={Uusimaa} />
+            <Route path="/Ridas" exact component={Ridas} /> 
             <Route path="/Hiidenvesi" exact component={Hiidenvesi} /> 
             <Route path="/Karkkilankosket" exact component={Karkkilankosket} /> 
             <Route path="/LantinenSuomenlahti" exact component={LantinenSuomenlahti} /> 

@@ -43,7 +43,7 @@ const Kalapaikka: React.FC = () => {
         </div>
         <section>
         <p>
-          <strong>Kalastuskohdelaji</strong>: ahven, harjus, hauki, kuha ja taimen. Istutettuna järvilohi.
+          <strong>Kalasto</strong>: ahven, harjus, hauki, kuha ja taimen. Istutettuna järvilohi.
           </p>
           <p>
           <strong>Jokikalastuskohteet</strong>: Heijostenkoski, Tuhmakoski, Vihanninjoki, Karajoki, Selänpäänjoki, Muittarinkoski, Kalmukoski, Lehtolankoski, Riekonkoski, Majakoski, Konttijoki-Kotajoki ja Lannejoki.

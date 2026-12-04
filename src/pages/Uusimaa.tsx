@@ -1,5 +1,5 @@
 import MainLayout from '../components/MainLayoutComp';
-import SatakuntaComp from '../components/UusimaaComp';
+import UusimaaComp from '../components/UusimaaComp';
 import React, { useCallback } from 'react';
 import Footer from "./Footer";
 
@@ -13,7 +13,7 @@ const Uusimaa: React.FC = () => {
 
   return (
       <MainLayout title="Fisumobi" pagetitle={<span style={{ fontSize: '0.9rem', color: '#007aff', letterSpacing: '2px', fontStyle: 'italic' }}> - Kalastuspaikat</span>} footer={footer}>
-           <SatakuntaComp /> 
+           <UusimaaComp /> 
       </MainLayout>
   );
 };

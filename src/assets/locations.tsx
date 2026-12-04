@@ -275,6 +275,20 @@ export const kalapaikat: Location[] = [
   },
   //Uusimaa
   {
+    paikka: 'Ridasjärvi - Hyvinkää',
+    lat: 60.64223242618073, 
+    lng: 24.985413660372245,
+    lajit: 'hauki ja ahven, suutari, särki, lahna ja sorva',
+    url:'../ridas'
+  },
+  {
+    paikka: 'Sykäri - Hyvinkää',
+    lat: 60.66851214505122, 
+    lng: 25.047825287543404,
+    lajit: 'hauki, ahven, kuha, suutari, särki, lahna ja sorva',
+    url:'../ridas'
+  },
+  {
     paikka: 'Hiidenvesi - Lohja, Vihti, Nummela',
     lat: 60.3748,
     lng: 24.1989,
@@ -409,49 +423,49 @@ export const kalapaikat: Location[] = [
   },
   //ahvenanmaa
   {
-    paikka: 'ahvenanmaa - Mariehamnskortet',
+    paikka: 'Ahvenanmaa - Mariehamnskortet',
     lat: 60.104520,
     lng: 19.936429,
     lajit: 'ahven, hauki ja siika',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Asterholma',
+    paikka: 'Ahvenanmaa - Asterholma',
     lat: 60.307418,
     lng: 21.058640,
     lajit: 'ahven, hauki, meritaimen ja siika',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Björnholma - södra',
+    paikka: 'Ahvenanmaa - Björnholma - södra',
     lat: 60.428577,
     lng: 21.039769,
     lajit: 'hauki, ahven ja siika',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Korsö fjärden och Väster fjärden',
+    paikka: 'Ahvenanmaa - Korsö fjärden och Väster fjärden',
     lat: 60.41424205475057,
     lng: 20.98281548803063,
     lajit: 'hauki,  ahven, meritaimen, ja siika',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Hellsö Fiskelag och Samfälldas vattenområde',
+    paikka: 'Ahvenanmaa - Hellsö Fiskelag och Samfälldas vattenområde',
     lat: 59.9543467404071, 
     lng: 20.94119300884714,
     lajit: 'ahven, hauki ja siika',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Överboda Fiskelag',
+    paikka: 'Ahvenanmaa - Överboda Fiskelag',
     lat: 59.926659567572436,  
     lng: 20.901367570962133,
     lajit: 'ahven ja hauki',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Finnö bys samfällda vattenområde',
+    paikka: 'Ahvenanmaa - Finnö bys samfällda vattenområde',
     lat: 59.863739152556086,   
     lng: 21.070466073910676,
     lajit: 'ahven ja hauki',
@@ -459,238 +473,238 @@ export const kalapaikat: Location[] = [
   },
 
   {
-    paikka: 'ahvenanmaa - Kumlinge bys samfällda fiskevatten',
+    paikka: 'Ahvenanmaa - Kumlinge bys samfällda fiskevatten',
     lat: 60.2607,
     lng: 20.7959,
     lajit: 'ahven, hauki, meritaimen ja siika',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Seglinge fiskevatten',
+    paikka: 'Ahvenanmaa - Seglinge fiskevatten',
     lat: 60.19299, 
     lng: 20.69591,
     lajit: 'ahven, hauki ja siika',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Vårdö by samfällda fiskevatten',
+    paikka: 'Ahvenanmaa - Vårdö by samfällda fiskevatten',
     lat: 60.2526, 
     lng:  20.4360,
     lajit: 'ahven, hauki ja siika',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Hulta',
+    paikka: 'Ahvenanmaa - Hulta',
     lat: 60.2929,
     lng: 20.2688,
     lajit: 'hauki, ahven, kuha ja siika',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Västra Delvik',
+    paikka: 'Ahvenanmaa - Västra Delvik',
     lat: 60.2454, 
     lng: 20.2183,
     lajit: 'ahven, hauki, kuha, meritaimen ja siika',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Sonboda Fiskekortsområde',
+    paikka: 'Ahvenanmaa - Sonboda Fiskekortsområde',
     lat: 60.049, 
     lng: 20.4875,
     lajit: 'hauki, ahven ja siika',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Wessingsboda',
+    paikka: 'Ahvenanmaa - Wessingsboda',
     lat: 60.04314829399492, 
     lng: 20.17884469925018,
     lajit: 'ahven, hauki, meritaimen ja siika',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Hellestorp',
+    paikka: 'Ahvenanmaa - Hellestorp',
     lat: 60.07073751784584,  
     lng: 20.089696828726787,
     lajit: 'ahven ja siika',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Ytterbyviken, Ösundet, Lumparn',
+    paikka: 'Ahvenanmaa - Ytterbyviken, Ösundet, Lumparn',
     lat: 60.17489082580804, 
     lng: 20.04077333651818,
     lajit: 'ahven, hauki, kuha, meritaimen ja siika',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Söderby samfällda',
+    paikka: 'Ahvenanmaa - Söderby samfällda',
     lat: 60.03815138054828, 
     lng: 20.044626087361017,
     lajit: 'hauki, ahven, siika ja kuha',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Önningeby Sammfälligheter',
+    paikka: 'Ahvenanmaa - Önningeby Sammfälligheter',
     lat: 60.11606002153024, 
     lng: 20.024727919551427,
     lajit: 'hauki ja ahven',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Vesterkalmare bys fiskevatten',
+    paikka: 'Ahvenanmaa - Vesterkalmare bys fiskevatten',
     lat: 60.10266610646099,  
     lng: 19.969066125443156,
     lajit: 'ahven, hauki ja siika',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Lemböte',
+    paikka: 'Ahvenanmaa - Lemböte',
     lat: 60.079814859233615,    
     lng: 19.975027029557463,
     lajit: 'ahven, hauki, kuha, meritaimen, lohi ja siika',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Landskapets fiskekortsområden',
+    paikka: 'Ahvenanmaa - Landskapets fiskekortsområden',
     lat: 60.071916240498226,   
     lng: 19.926582101608886,
     lajit: 'meritaimen, siika ja ahven',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Hammarudda',
+    paikka: 'Ahvenanmaa - Hammarudda',
     lat: 60.07106839705427,   
     lng: 19.829232996983542,
     lajit: 'meritaimen, lohi, ahven ja hauki',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Kungsö',
+    paikka: 'Ahvenanmaa - Kungsö',
     lat: 60.098733225856996,   
     lng: 19.84123217113263,
     lajit: 'meritaimen, ahven, lohi ja hauki',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Eckerö Torp fiskevatten',
+    paikka: 'Ahvenanmaa - Eckerö Torp fiskevatten',
     lat: 60.16740792851902,   
     lng: 19.597875104227136,
     lajit: 'säyne, ahven, hauki, meritaimen ja lohi',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Björnhuvud',
+    paikka: 'Ahvenanmaa - Björnhuvud',
     lat: 60.177424633454045,    
     lng: 19.659314696552865,
     lajit: 'ahven, hauki, lohi, siika ja meritaimen,',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Södra Marsund',
+    paikka: 'Ahvenanmaa - Södra Marsund',
     lat: 60.2048247210915,    
     lng: 19.68235761648442,
     lajit: 'ahven, meritaimen, hauki, lohi ja siika',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Bovik med flera byars fiskelag',
+    paikka: 'Ahvenanmaa - Bovik med flera byars fiskelag',
     lat: 60.26485731807998,     
     lng: 19.699009801572966,
     lajit: 'ahven, hauki ja siika',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Eckerökortet',
+    paikka: 'Ahvenanmaa - Eckerökortet',
     lat: 60.21785658293261,      
     lng: 19.58617537753683,
     lajit: 'ahven, hauki, meritaimen, lohi, siika ja säyne',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Kyrkoby Byalags Fiskevatten',
+    paikka: 'Ahvenanmaa - Kyrkoby Byalags Fiskevatten',
     lat: 60.223308057224,        
     lng: 19.557620684651535,
     lajit: 'ahven, hauki ja säyne',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Storbykortet',
+    paikka: 'Ahvenanmaa - Storbykortet',
     lat: 60.22544427240099,       
     lng: 19.5607694942101,
     lajit: 'ahven, hauki ja säyne',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Svartsmara By SFF Svartsmara fiskevatten',
+    paikka: 'Ahvenanmaa - Svartsmara By SFF Svartsmara fiskevatten',
     lat: 60.267422379451475,        
     lng: 19.85188137632562,
     lajit: 'ahven, hauki, kuha ja säyne',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Bergö fiskeområde',
+    paikka: 'Ahvenanmaa - Bergö fiskeområde',
     lat: 60.30424536866668,         
     lng: 19.82708694873097,
     lajit: 'ahven, hauki, ja kuha',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Strömma fiskevatten',
+    paikka: 'Ahvenanmaa - Strömma fiskevatten',
     lat: 60.30491428491801,         
     lng: 19.7785518655223,
     lajit: 'ahven, hauki, siika ja kuha',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Vandöfjärden, Ödkarby viken, Tellviken',
+    paikka: 'Ahvenanmaa - Vandöfjärden, Ödkarby viken, Tellviken',
     lat: 60.30591538767172,          
     lng: 19.933005759078778,
     lajit: 'ahven, hauki ja kuha',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Skarpnåtö fiskelag Västerfjärden, leviksfjärden',
+    paikka: 'Ahvenanmaa - Skarpnåtö fiskelag Västerfjärden, leviksfjärden',
     lat: 60.33264777591723,           
     lng: 19.733803542055426,
     lajit: 'ahven, hauki, säyne ja siika',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Snäckö',
+    paikka: 'Ahvenanmaa - Snäckö',
     lat: 60.35207577132138,            
     lng: 19.795296400275877,
     lajit: 'ahven, hauki, kuha, siika ja säyne',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Dånö',
+    paikka: 'Ahvenanmaa - Dånö',
     lat: 60.40488672642743,             
     lng: 19.771017433748067,
     lajit: 'ahven, hauki, kuha, meritaimen ja siika',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Östergeta vattenområden',
+    paikka: 'Ahvenanmaa - Östergeta vattenområden',
     lat: 60.42153064703469,              
     lng: 19.940345454643165,
     lajit: 'ahven, hauki, siika, säyne, meritaimen ja lohi',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Bertby fiskevatten',
+    paikka: 'Ahvenanmaa - Bertby fiskevatten',
     lat: 60.35992939605624,              
     lng: 20.121343786405806,
     lajit: 'ahven, hauki, siika ja meritaimen',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Tengsöda Tengsöda fiskelag och samfällda',
+    paikka: 'Ahvenanmaa - Tengsöda Tengsöda fiskelag och samfällda',
     lat: 60.3228152333987,               
     lng: 20.215758878082617,
     lajit: 'meritaimen, ahven, hauki ja siika',
     url: '../place/ahvenanmaa'
   },
   {
-    paikka: 'ahvenanmaa - Sibby samfällda vattenområde',
+    paikka: 'Ahvenanmaa - Sibby samfällda vattenområde',
     lat: 60.28553406845738,               
     lng: 20.180813214820475,
     lajit: 'ahven, hauki ja siika',

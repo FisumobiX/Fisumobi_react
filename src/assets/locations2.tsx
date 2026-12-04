@@ -460,6 +460,18 @@ export const veneenlaskupaikat: Location[] = [
 },
 //Uusimaa
 {
+  paikka: "Ridasjärvi",
+  lat: 60.649794649108884, 
+  lng: 24.991025953008737,
+  luiskantyyppi: "betoni/sora"
+},
+{
+  paikka: "Ridasjärvi",
+  lat: 60.64215522437497, 
+  lng: 25.003741540669743,
+  luiskantyyppi: "betoni/sora"
+},
+{
   paikka: "Stagsundet/Gennarbyviken",
   lat: 59.922789,
   lng: 23.203305,

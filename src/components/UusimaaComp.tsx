@@ -7,6 +7,9 @@ const UusimaaComp: React.FC = () => {
         <IonListHeader className='kalastupaikkaHeader' lines="none">
           <IonLabel><strong>Uudenmaan kalastuspaikkoja</strong></IonLabel>
         </IonListHeader>
+        <IonItem button routerLink="/ridas" detail lines="inset">
+          <IonLabel>Ridas- ja Sykärijärvi</IonLabel>
+        </IonItem>
         <IonItem button routerLink="/hiidenvesi" detail lines="inset">
           <IonLabel>Hiidenvesi</IonLabel>
         </IonItem>
